@@ -295,7 +295,8 @@ Berdasarkan output `train.py`, evaluasi kesalahan dilakukan dengan meninjau samp
 
 ### 11.2 Revisi berdasarkan umpan balik
 
-1. `[Tuliskan revisi antarmuka atau model yang dilakukan berdasarkan temuan uji pengguna]`
+1. Kalibrasi threshold probabilitas di app.py: Karena recall kelas 1 rendah (0.35), uji coba ambang keputusan (misalnya 0.35–0.45) untuk kasus skrining lalu bandingkan perubahan precision, recall, dan F1-Score kelas 1.
+2. Penambahan fitur domain setelah split: Tambahkan fitur seperti jarak ph dari titik netral (|ph - 7.0|) atau indikator kelengkapan parameter (jumlah missing values sebelum imputasi), karena 3 kolom utama memiliki proporsi kosong cukup besar.
 
 ### 11.3 Keterbatasan
 
