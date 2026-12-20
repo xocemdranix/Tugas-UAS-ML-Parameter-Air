@@ -301,7 +301,7 @@ Dataset yang digunakan adalah `water_potability.csv` dengan total **3.276 baris*
   * *Recall* kelas `1` pada model awal masih rendah (`0.35`) karena tumpang tindih pola fitur antarkelas.
   * Ambang acuan rekomendasi bersifat indikatif dan belum divalidasi untuk sertifikasi air minum atau kondisi sensor *real-time*.
 
-## 13. Referensi
+## 12. Referensi
 
 1. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 2. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
