@@ -187,6 +187,10 @@ Metode ini direkomendasikan apabila Anda tidak ingin melakukan konfigurasi Pytho
    ```
    Buka tautan `https://*.trycloudflare.com` yang muncul di output sel.
 
+6. **Alternatif buka Run.ipynb:**
+  Buka Run.ipynb di notebook dan jalankan perintahnya
+
+
 ## 7. Struktur Folder
 
 ```text
