@@ -1,0 +1,70 @@
+{
+  "best_model_name": "Random Forest",
+  "feature_cols": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "train_medians": {
+    "ph": 7.035036795196814,
+    "Hardness": 196.92806093779086,
+    "Solids": 20866.335842223954,
+    "Chloramines": 7.118161983426347,
+    "Sulfate": 333.073545745888,
+    "Conductivity": 424.94133573042495,
+    "Organic_carbon": 14.214779561341032,
+    "Trihalomethanes": 66.56570894421057,
+    "Turbidity": 3.9696018473949692
+  },
+  "train_stds": {
+    "ph": 1.592009276861102,
+    "Hardness": 32.63771308653188,
+    "Solids": 8760.109346761015,
+    "Chloramines": 1.5992199812830485,
+    "Sulfate": 41.52618474099273,
+    "Conductivity": 80.94380503004561,
+    "Organic_carbon": 3.296556424114555,
+    "Trihalomethanes": 16.21520850840065,
+    "Turbidity": 0.7803422770474865
+  },
+  "feature_importances": {
+    "ph": 0.14739078887375956,
+    "Hardness": 0.11828544900453786,
+    "Solids": 0.11493174699222672,
+    "Chloramines": 0.113924503706479,
+    "Sulfate": 0.15265977097851216,
+    "Conductivity": 0.09300853029430403,
+    "Organic_carbon": 0.08561538366561872,
+    "Trihalomethanes": 0.08390792124900417,
+    "Turbidity": 0.09027590523555767
+  },
+  "metrics_table": [
+    {
+      "Model": "Baseline (Kelas Mayoritas)",
+      "CV F1-Score": 0.0,
+      "Test Accuracy": 0.6098,
+      "Test F1-Score": 0.0,
+      "Test ROC-AUC": 0.5
+    },
+    {
+      "Model": "Random Forest",
+      "CV F1-Score": 0.4759,
+      "Test Accuracy": 0.657,
+      "Test F1-Score": 0.4444,
+      "Test ROC-AUC": 0.6731
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV F1-Score": 0.3797,
+      "Test Accuracy": 0.657,
+      "Test F1-Score": 0.3733,
+      "Test ROC-AUC": 0.6588
+    }
+  ]
+}
