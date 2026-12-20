@@ -288,6 +288,11 @@ Dataset yang digunakan adalah `water_potability.csv` dengan total **3.276 baris*
 7. Pada tab **Performa & Evaluasi Model**, tinjau tabel perbandingan *baseline* dan model ML.
 8. Gunakan hasil sebagai skrining awal dan lakukan verifikasi lanjutan sebelum mengambil keputusan operasional.
 
+### 10.2 Menggunakan Sistem Revisi
+1. Buka Folder Revisi
+2. Hapus Kurung dan Kata Revisi di File
+3. Taruh File sesuai dengan tempat file sistem yang lama
+
 ## 11. Pengujian Pengguna dan Keterbatasan
 
 * Uji prototipe dilakukan bersama minimal 2 calon pengguna/peserta simulasi menggunakan skenario normal, tercemar, dan kasus batas, dengan mencatat ketepatan keputusan, waktu penyelesaian, serta umpan balik.
