@@ -274,18 +274,13 @@ Sistem mengintegrasikan tiga berkas CSV dengan skema fitur dan target yang sama:
   * Fitur `missing_count` bernilai `0` pada baris dari `water_potability-updated.csv`.
   * Ambang acuan rekomendasi bersifat indikatif dan belum divalidasi untuk sertifikasi air minum atau sensor *real-time*.
 
-## 12. Tim Pengembang
-
-| No. | Nama | NPM | Peran |
-| :---: | :--- | :--- | :--- |
-| 1 | [Nama Anggota 1] | [NPM] | Data & Masalah |
-| 2 | [Nama Anggota 2] | [NPM] | Model & Evaluasi |
-| 3 | [Nama Anggota 3] | [NPM] | Produk & Pengguna |
-
-## 13. Referensi
+## 12. Referensi
 
 1. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 2. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
-3. Kaggle. *Water Potability Dataset*. https://www.kaggle.com
+3. Kaggle. [*Water Potability Detection Dataset*](https://www.kaggle.com/datasets/fadikaram/water-potability-detection-dataset). 
+4. Kaggle. [*Water Quality & Potability Dataset*](https://www.kaggle.com/datasets/tusharpaul2001/crop-water-management-and-quality/data). 
+5. Kaggle. *[Water Potability Dataset](https://www.kaggle.com/datasets/devanshibavaria/water-potability-dataset-with-10-parameteres)*. 
 
-**TirtaCerdas — Skrining Awal dan Penjelasan Kondisi Kualitas Air Berbasis Machine Learning.**
+## Penggunaan AI generatif
+Draf awal rancangan, kode, dan dokumen dibantu AI. 
