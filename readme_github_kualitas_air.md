@@ -267,6 +267,12 @@ Sistem mengintegrasikan tiga berkas CSV dengan skema fitur dan target yang sama:
 5. Klik **Analisis Kondisi Air** lalu tinjau status, peringatan zona ambigu, 3 faktor pemicu utama, dan rekomendasi.
 6. Buka tab **Performa & Evaluasi Model** untuk memeriksa metrik perbandingan, *threshold* optimal, dan ringkasan dataset aktif.
 
+
+### 10.3 Menggunakan Sistem Revisi
+1. Buka Folder Revisi
+2. Hapus Kurung dan Kata Revisi di File
+3. Taruh File sesuai dengan tempat file sistem yang lama
+
 ## 11. Pengujian Pengguna dan Keterbatasan
 
 * **Keterbatasan:**
