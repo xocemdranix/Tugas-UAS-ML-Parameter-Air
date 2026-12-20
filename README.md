@@ -304,20 +304,8 @@ Berdasarkan output `train.py`, evaluasi kesalahan dilakukan dengan meninjau samp
 * Prototipe ditujukan untuk skrining awal non-konsumsi dan bukan pengganti uji laboratorium resmi.
 * Hasil uji pengguna pada sampel kecil bersifat ilustratif dan tidak dapat digeneralisasi secara luas.
 
-## 12. Tim Pengembang
-
-Proyek ini dikembangkan oleh mahasiswa Program Studi Informatika, Fakultas Teknik, Universitas Bengkulu.
-
-| No. | Nama | NPM | Peran |
-| ----- | ----- | ----- | ----- |
-| 1 | [Nama Anggota 1] | [NPM] | Data & Masalah |
-| 2 | [Nama Anggota 2] | [NPM] | Model & Evaluasi |
-| 3 | [Nama Anggota 3] | [NPM] | Produk & Pengguna |
-
-## 13. Referensi
+## 12. Referensi
 
 1. Dataset publik *Water Potability* (Kaggle).
 2. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 3. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
-
-**AquaCheckML — Skrining Cerdas untuk Mendukung Pemantauan Awal Kualitas Air.**
