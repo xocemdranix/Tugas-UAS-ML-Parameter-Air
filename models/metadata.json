@@ -1,0 +1,83 @@
+{
+  "best_model_name": "Random Forest (Revisi)",
+  "best_threshold": 0.45,
+  "loaded_datasets": [
+    "water_potability.csv",
+    "water_quality.csv",
+    "water_potability-updated.csv"
+  ],
+  "source_row_counts": {
+    "water_potability.csv": 3276,
+    "water_quality.csv": 3276,
+    "water_potability-updated.csv": 9154
+  },
+  "raw_rows_combined": 15706,
+  "unique_rows_after_dedup": 4356,
+  "feature_cols": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "train_medians": {
+    "ph": 7.080794504276835,
+    "Hardness": 196.8955798168875,
+    "Solids": 20850.977616772616,
+    "Chloramines": 7.118465402895634,
+    "Sulfate": 333.7757766108135,
+    "Conductivity": 422.45226881690155,
+    "Organic_carbon": 14.151505645533234,
+    "Trihalomethanes": 66.39629294676803,
+    "Turbidity": 3.9564642177182217
+  },
+  "train_stds": {
+    "ph": 1.5208189038757762,
+    "Hardness": 33.11626321363129,
+    "Solids": 8687.443730020063,
+    "Chloramines": 1.5756874711315225,
+    "Sulfate": 37.94464427974749,
+    "Conductivity": 80.72012456917,
+    "Organic_carbon": 3.2950598678423364,
+    "Trihalomethanes": 16.089363638474083,
+    "Turbidity": 0.7749083403662482
+  },
+  "feature_importances": {
+    "ph": 0.10931709415313137,
+    "Hardness": 0.12126072481727178,
+    "Solids": 0.10597516043475659,
+    "Chloramines": 0.10342700743334263,
+    "Sulfate": 0.12820022500436742,
+    "Conductivity": 0.0899148376597843,
+    "Organic_carbon": 0.08796692818765155,
+    "Trihalomethanes": 0.08450787971017541,
+    "Turbidity": 0.08647509123219281
+  },
+  "metrics_table": [
+    {
+      "Model": "Baseline (Kelas Mayoritas)",
+      "CV F1-Score": 0.0,
+      "Test Accuracy": 0.6135,
+      "Test F1-Score": 0.0,
+      "Test ROC-AUC": 0.5
+    },
+    {
+      "Model": "Random Forest (Revisi)",
+      "CV F1-Score": 0.6194,
+      "Test Accuracy": 0.7592,
+      "Test F1-Score": 0.6303,
+      "Test ROC-AUC": 0.8336
+    },
+    {
+      "Model": "Gradient Boosting (Revisi)",
+      "CV F1-Score": 0.4642,
+      "Test Accuracy": 0.6927,
+      "Test F1-Score": 0.4508,
+      "Test ROC-AUC": 0.7354
+    }
+  ]
+}
