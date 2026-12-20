@@ -305,7 +305,9 @@ Dataset yang digunakan adalah `water_potability.csv` dengan total **3.276 baris*
 
 1. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 2. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
-3. Kaggle. *Water Potability Dataset*. https://www.kaggle.com
+3. Kaggle. [*Water Potability Detection Dataset*](https://www.kaggle.com/datasets/fadikaram/water-potability-detection-dataset). 
+4. Kaggle. [*Water Quality & Potability Dataset*](https://www.kaggle.com/datasets/tusharpaul2001/crop-water-management-and-quality/data). 
+5. Kaggle. *[Water Potability Dataset](https://www.kaggle.com/datasets/devanshibavaria/water-potability-dataset-with-10-parameteres)*. 
 
 ## Penggunaan AI generatif
 Draf awal rancangan, kode, dan dokumen dibantu AI. 
