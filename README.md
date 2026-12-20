@@ -278,6 +278,5 @@ Sistem mengintegrasikan tiga berkas CSV dengan skema fitur dan target yang sama:
 12, 2825–2830.
 4. Streamlit. Dokumentasi Streamlit. https://docs.streamlit.io
 5. [Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/devanshibavaria/water-potability-dataset-with-10-parameteres)
-6. [Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/tusharpaul2001/crop-water-management-and-quality/data)
-
-7.[ Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/fadikaram/water-potability-detection-dataset)
+6. [Kaggle. Water Quality & Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/tusharpaul2001/crop-water-management-and-quality/data)
+7.[ Kaggle. Water Potability Detection Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/fadikaram/water-potability-detection-dataset)
