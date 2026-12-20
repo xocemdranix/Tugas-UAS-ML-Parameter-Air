@@ -277,8 +277,6 @@ Dataset yang digunakan adalah `water_potability.csv` dengan total **3.276 baris*
 | :---: | :---: | :---: |
 | ![Distribusi kelas target](outputs/eda_1_distribusi_target.png) | ![Matriks korelasi fitur](outputs/eda_2_korelasi_fitur.png) | ![Boxplot parameter per kelas](outputs/eda_3_boxplot_parameter.png) |
 
-*(Jika Anda menambahkan tangkapan layar aplikasi ke folder `image/`, tautkan dengan format `![Deskripsi](image/<nama-file>.png)`).*
-
 ### 10.2 Petunjuk penggunaan
 
 1. Pastikan `python train.py` sudah dijalankan (secara lokal maupun di notebook) sehingga `models/water_model.joblib` dan `models/metadata.json` tersedia.
@@ -298,18 +296,8 @@ Dataset yang digunakan adalah `water_potability.csv` dengan total **3.276 baris*
   * *Recall* kelas `1` pada model awal masih rendah (`0.35`) karena tumpang tindih pola fitur antarkelas.
   * Ambang acuan rekomendasi bersifat indikatif dan belum divalidasi untuk sertifikasi air minum atau kondisi sensor *real-time*.
 
-## 12. Tim Pengembang
-
-| No. | Nama | NPM | Peran |
-| :---: | :--- | :--- | :--- |
-| 1 | [Nama Anggota 1] | [NPM] | Data & Masalah |
-| 2 | [Nama Anggota 2] | [NPM] | Model & Evaluasi |
-| 3 | [Nama Anggota 3] | [NPM] | Produk & Pengguna |
-
 ## 13. Referensi
 
 1. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 2. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
 3. Kaggle. *Water Potability Dataset*. https://www.kaggle.com
-
-**TirtaCerdas — Skrining Awal dan Penjelasan Kondisi Kualitas Air Berbasis Machine Learning.**
