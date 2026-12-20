@@ -270,18 +270,13 @@ Sistem mengintegrasikan tiga berkas CSV dengan skema fitur dan target yang sama:
   * Fitur `missing_count` bernilai `0` pada baris dari `water_potability-updated.csv`.
   * Ambang acuan rekomendasi bersifat indikatif dan belum divalidasi untuk sertifikasi air minum atau sensor *real-time*.
 
-## 12. Tim Pengembang
+## 12. Referensi
 
-| No. | Nama | NPM | Peran |
-| :---: | :--- | :--- | :--- |
-| 1 | [Nama Anggota 1] | [NPM] | Data & Masalah |
-| 2 | [Nama Anggota 2] | [NPM] | Model & Evaluasi |
-| 3 | [Nama Anggota 3] | [NPM] | Produk & Pengguna |
-
-## 13. Referensi
-
-1. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
-2. Streamlit. *Dokumentasi Streamlit*. https://docs.streamlit.io
-3. Kaggle. *Water Potability Dataset*. https://www.kaggle.com
-
-**TirtaCerdas — Skrining Awal dan Penjelasan Kondisi Kualitas Air Berbasis Machine Learning.**
+1. Anderson, L. W., & Krathwohl, D. R. (Eds.).  (2001).  A Taxonomy for Learning, Teaching, and Assessing.
+2. Mezirow, J. (1991). Transformative Dimensions of Adult  Learning.
+3. Pedregosa, F., dkk. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research,
+12, 2825–2830.
+4. Streamlit. Dokumentasi Streamlit. https://docs.streamlit.io
+5. [Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/devanshibavaria/water-potability-dataset-with-10-parameteres)
+6. [Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/tusharpaul2001/crop-water-management-and-quality/data)
+7.[ Kaggle. Water Potability Dataset. https://www.kaggle.com](https://www.kaggle.com/datasets/fadikaram/water-potability-detection-dataset)
